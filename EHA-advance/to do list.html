@@ -1,0 +1,66 @@
+<html>
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+   
+    <title>To Do List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 70px;
+        }
+        h1 {
+            color: #333;
+        }
+        ul {
+            list-style: none;
+            padding: none;
+        }
+        li {
+            background-color: blue;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 50px;
+            color:black; 
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: color 2s;
+        }
+        li.fagge {
+            color: rgb(39, 9, 9);
+            background: rgb(6, 78, 6);
+        }
+        .asifagge {
+            display: none;
+            font-size: 30px;
+            color: rgb(5, 3, 2);
+        }
+        li.fagge .asifagge {
+            display: inline; 
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Interactive To Do List</h1>
+    <h1 style="color: rgb(54, 3, 23); font-size: 5em; text-align: center;">Courses to Cover</h1>
+    <ul>
+        <li onclick="toggleTask(this)">to complete HTML & CSS<span class="asifagge">✔</span></li>
+        <li onclick="toggleTask(this)">to complete Javascript<span class="asifagge">✔</span></li>
+        <li onclick="toggleTask(this)">to start python<span class="asifagge">✔</span></li>
+        <li onclick="toggleTask(this)">to start django<span class="asifagge">✔</span></li>
+        <li onclick="toggleTask(this)">to start C++<span class="asifagge">✔</span></li>
+        <li onclick="toggleTask(this)">to start C<span class="asifagge">✔</span></li>
+    </ul>
+
+    <script>
+        function toggleTask(item) {
+            item.classList.toggle('fagge');
+        }
+    </script>
+
+</body>
+</html>
